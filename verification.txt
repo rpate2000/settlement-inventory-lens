@@ -1,0 +1,29 @@
+{
+  "facts": 6000000,
+  "instructions": 1500000,
+  "baseline": {
+    "instructions": 1500000,
+    "dueShares": 1905001555,
+    "shortInstructions": 1076641,
+    "shortShares": 692543266,
+    "returnedShares": 102510280
+  },
+  "comparison": {
+    "instructions": 1500000,
+    "dueShares": 1905001555,
+    "shortInstructions": 1020440,
+    "shortShares": 621678643,
+    "returnedShares": 203340348
+  },
+  "checks": {
+    "sqlPythonParity": "36 cohorts \u00d7 5 metrics",
+    "uniqueKey": "instruction, kind",
+    "queryPlan": [
+      "MATERIALIZE cutoffs",
+      "SCAN 3 CONSTANT ROWS",
+      "SCAN reconstructed",
+      "SCAN cutoffs",
+      "USE TEMP B-TREE FOR GROUP BY"
+    ]
+  }
+}
